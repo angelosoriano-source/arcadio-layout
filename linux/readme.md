@@ -1,71 +1,49 @@
 ### Instalación en Linux
 
-La instalación en distribuciones basadas en Linux (Ubuntu, Fedora, Arch, etc.) se realiza mediante un script automatizado que agrega Arcadio a la configuración de X11/Wayland, esto crea un archivo aparte que no afecta los archivos xkb de tu sistema.
-
-Installation on Linux-based distributions (Ubuntu, Fedora, Arch, etc.) is done via an automated script that adds Arcadio to your X11/Wayland configuration. This creates a separate file that does not affect your system's existing xkb files.
-
 **Pasos:**
-1. Descarga el archivo llamado install.sh
-   
-2. Abre una terminal y navega hasta la carpeta donde este el archivo:
-   Ejemplo: `cd /home/usuario/Downloads`
+1. Descarga las carpetas `symbols/` y `rules/` de este directorio (`linux/`).
+2. Abre una terminal en la carpeta donde las descargaste y cópialas a tu directorio de usuario:
 
-3. Dale permisos de ejecución al instalador:
-   `chmod +x install.sh`
-   
-4. Ejecuta el script con privilegios de administrador:
-   `sudo ./install.sh`
-   
-5. **¡Listo!** Al terminar cierra sesión y vuelve a entrar (o reinicia tu PC). Ve a la **Configuración de Teclado** de tu sistema, busca "Arcadio" y agrégalo segun te convenga, en formato ISO o ANSI.
+   ```bash
+   mkdir -p ~/.config/xkb/symbols ~/.config/xkb/rules
+   cp symbols/arcadio ~/.config/xkb/symbols/
+   cp rules/evdev.xml ~/.config/xkb/rules/
+
+
+4. Abre la **Configuración de Teclado** de tu sistema, busca **"Arcadio"** y agrégalo en formato **ISO (Español)** o **ANSI (US International)** *(si no aparece al instante, cierra sesión y vuelve a entrar)*.
+* *Nota para gestores de ventanas (Hyprland / Sway):* Añade `kb_layout = arcadio` y `kb_variant = iso` (o `ansi`) en tu configuración de entrada.
+
 
 ### Desinstalación
 
-**Pasos:**
-1. Descarga el archivo llamado uninstall.sh
-   
-2. Abre una terminal y navega hasta la carpeta donde este el archivo:
-   Ejemplo: `cd /home/usuario/Downloads`
+Para eliminar Arcadio por completo, borra los dos archivos copiados:
 
-3. Dale permisos de ejecución al instalador:
-   `chmod +x uninstall.sh`
-   
-4. Ejecuta el script con privilegios de administrador:
-   `sudo ./uninstall.sh`
+```bash
+rm -f ~/.config/xkb/symbols/arcadio ~/.config/xkb/rules/evdev.xml
 
-5. Cierra sesion o reinicia tu pc, de esta manera ya no tendras Arcadio en tu sistema.
+```
 
-### Installation
+### Installation on Linux
+
 
 **Steps:**
 
-1. Download the file named install.sh.
+1. Download the `symbols/` and `rules/` folders from this directory (`linux/`).
+2. Open a terminal inside the downloaded folder and copy them to your user directory:
 
-2. Open a terminal and navigate to the folder where the file is located:
-Example: `cd /home/user/Downloads`
+```bash
+mkdir -p ~/.config/xkb/symbols ~/.config/xkb/rules
+cp symbols/arcadio ~/.config/xkb/symbols/
+cp rules/evdev.xml ~/.config/xkb/rules/
 
-3. Grant execution permissions to the installer:
-`chmod +x install.sh`
+```
 
-4. Run the script with administrator privileges:
-`sudo ./install.sh`
-
-5. Done! Once finished, log out and log back in (or restart your PC). Go to your system's Keyboard Settings, search for "Arcadio," and add it as needed in either ISO or ANSI format.
-
+3. Open your system's **Keyboard Settings**, search for **"Arcadio"**, and add either the **ISO (Spanish)** or **ANSI (US International)** variant *(if it does not show up immediately, log out and log back in)*.
+* *Note for window managers (Hyprland / Sway):* Set `kb_layout = arcadio` and `kb_variant = iso` (or `ansi`) in your input configuration.
 
 ### Uninstallation
 
-**Steps:**
+To completely remove Arcadio, delete both files:
 
-1. Download the file named uninstall.sh.
-
-2. Open a terminal and navigate to the folder where the file is located:
-Example: `cd /home/user/Downloads`
-
-3. Grant execution permissions to the uninstaller:
-`chmod +x uninstall.sh`
-
-4. Run the script with administrator privileges:
-`sudo ./uninstall.sh`
-
-5. Log out or restart your PC; Arcadio will be completely removed from your system.
-
+```bash
+rm -f ~/.config/xkb/symbols/arcadio ~/.config/xkb/rules/evdev.xml
