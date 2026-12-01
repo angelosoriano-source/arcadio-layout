@@ -1,74 +1,78 @@
 # Arcadio
-Arcadio Layout. Optimización para el español: alternativa a QWERTY.
+Arcadio Layout. Optimización para el español: alternativa pragmática a QWERTY.
 
 
-<img width="1170" height="308" alt="ArcadioISO" src="https://github.com/user-attachments/assets/171a3adc-5947-45e6-be19-187cfc0a5bd9" />
+<img width="1169" height="385" alt="ArcadioISO" src="https://github.com/user-attachments/assets/a60574c1-a81a-4c98-ad07-1965d8773a14" />
 
 
 # ¿Qué es Arcadio?
 
-Arcadio es una distribución de teclado diseñada para resolver de manera pragmática y eficiente las fallas biomecánicas más molestas al escribir en español.
+Arcadio es una distribución de teclado diseñada para resolver de manera pragmática y eficiente las fallas biomecánicas más molestas al escribir en español, sin obligarte a reaprender a escribir desde cero.
 
 # ¿Qué cambia respecto a QWERTY?
 
-Arcadio mantiene 23 de las 27 letras en su mismo dedo original (aunque cambien de fila o columna en el caso de los indices). Solo 2 letras cambian de dedo en la misma mano, y 2 cambian de mano.
+Arcadio mantiene **23 de las 27 letras** en su mismo dedo original (aunque cambien de fila o columna en el caso de los índices). Solo 2 letras cambian de dedo en la misma mano, y 2 cambian de mano.
 
-Se respetan los atajos de teclado Ctrl + Z ,X ,C ,V no se mueven fisicamente de su lugar usual de QWERTY.
+Se respetan los atajos de teclado esenciales: `Ctrl + Z, X, C, V` no se mueven físicamente de su lugar habitual en QWERTY.
 
 Esto da como resultado que conservas el **85% de tu memoria muscular** respecto a QWERTY.
 
 # ¿Para quién está hecho?
 
-1. **Usuarios prácticos:** Para todos aquellos que quieren cuidar sus manos con algo simple, pero no pueden permitirse pasar meses reaprendiendo un teclado desde cero ni tienen el presupuesto para comprar hardware ergonómico costoso. Se puede usar tanto en teclados formato ANSI e ISO.
+1. **Usuarios prácticos:** Para quienes desean cuidar sus manos con algo simple, pero no pueden permitirse pasar meses reaprendiendo un teclado desde cero ni tienen el presupuesto para comprar hardware ergonómico costoso. Es compatible tanto con teclados en formato **ANSI** como **ISO**.
 
-2. **Hispanohablantes (y más allá):** Está optimizado principalmente para el español. Sin embargo, dada su arquitectura basada en frecuencias, funciona de bunea manera en inglés, francés, portugués, italiano y demás lenguas de raíces romances o germánicas.
+2. **Hispanohablantes (y usuarios multilingües):** Está optimizado principalmente para el español. Sin embargo, dada su arquitectura basada en frecuencias y biomecánica, rinde de buena manera en inglés, francés, portugués, italiano y demás lenguas de raíces romances o germánicas.
 
 ## Arcadio en Números (vs. QWERTY)
 
-Analizado bajo el motor de **Colemak-DH** y **Keyboard Layout Analyzer (KLA)** para el idioma español:
+Analizado bajo el motor de **Cyanophage** en formato ISO con *Angle Mod* y el **analizador de Colemak-DH** para el idioma español:
 
-| Métrica                                  | Arcadio (Español) |  QWERTY   | ¿Qué significa para ti?                                                                                                   |
-| :--------------------------------------- | :---------------: | :-------: | :------------------------------------------------------------------------------------------------------------------------ |
-| **Esfuerzo Físico**                      |     **1.739**     |   2.313   | **~25% menos esfuerzo.** Tus dedos trabajan mucho menos al día.                                                           |
-| **Tropiezos (Bigramas de un solo dedo)** |     **2.94%**     |   8.87%   | **Fluidez total.** Casi nunca usarás el mismo dedo dos veces seguidas.                                                    |
-| **Balance de manos**                     |   **53% / 47%**   | 59% / 41% | **Simetría.** Se acabaron las sobrecargas en una sola mano.                                                               |
-| **Cambios de dedo**                      |    **Solo 4**     |     0     | **Fácil de aprender.** Solo las letras `D, U, R, K` cambian de dedo.                                                      |
-| **Uso del bloque base**                  |    **74.38%**     |  39.37%   | **Casi 3 de cada 4 teclas que presiones no estirarás los dedos**. Se reduce el esfuerzo a menos de la mitad.
-| **Uso de las columnas centrales**        |      **~7%**      |  ~15.5%   | **Menos estiramientos laterales.** Más de la mitad de estiramientos desaparecen.                                          |
+| Métrica | Arcadio (Español) | QWERTY (Español) | ¿Qué significa para ti? |
+| :--- | :---: | :---: | :--- |
+| **Esfuerzo Base (*Effort*)** | **471.89** | 989.32 | **52% menos esfuerzo.** Tus dedos recorren menos de la mitad de distancia. |
+| **Esfuerzo Total (*Word Effort*)** | **1278.1** | 2161.4 | **~41% menos desgaste** en palabras completas de uso real. |
+| **Bigramas de un dedo (*SFB*)** | **1.64%** | 6.59% | **75% menos tropiezos.** Se eliminan combinaciones críticas como `de` (2.14% en QWERTY). |
+| **Uso del bloque base** |    **74.38%**     |  39.37%   | **Casi 3 de cada 4 teclas que presiones no estirarás los dedos**. Se reduce el esfuerzo a menos de la mitad.
+| **Estiramientos laterales (*LSB*)** | **0.97%** | 2.66% | **63% menos estiramientos** incómodos hacia las columnas centrales. |
+| **Tijeras (*Scissors*)** | **0.27%** | 1.24% | **78% menos saltos** bruscos entre fila superior e inferior con dedos adyacentes. |
+| **Balance de manos** | **53.45% / 46.55%** | 60.18% / 39.82% | **Simetría real.** Se corrige la sobrecarga crónica de la mano izquierda en español. |
+| **Cambios de dedo** | **Solo 4** | 0 | **Curva de aprendizaje mínima.** Solo las letras `D, U, R, K` cambian de dedo. |
 
 
-Sí deseas comprobar más a fondo el rendimiento de Arcadio, **por favor mirar [Pruebas](/analysis/pruebas.md)**
+> **Nota sobre el bloque base:** Se refiere a las 10 posiciones ergonómicas de reposo natural considerando el movimiento de *curl* en los índices: las 8 teclas centrales de la fila guía (`A, S, E, T` y `N, I, O, P`) más las 2 posiciones de flexión natural (`C` y `R`).
 
-*(Nota: Sorprendentemente, su diseño rinde bien en inglés, logrando un esfuerzo fisico de 1.771).* **Por favor mirar [README-English](README-English.md)**
+
+Para sacarle el máximo provecho a Arcadio, guíate por la tabla de colores inferior. Se recomienda usar una digitación alternativa (*Angle Mod*), replicando el movimiento de *curl* (flexión) de la mano derecha también en la mano izquierda para lograr una escritura más natural y evitar girar la muñeca.
+
+
+<img width="1605" height="425" alt="ArcadioISO mapa dedos " src="https://github.com/user-attachments/assets/be606771-52e7-4570-8561-00bb23d3683a" />
+
+
+Si deseas comprobar más a fondo el rendimiento de Arcadio en otros analizadores (como KLA y el analizador de Colemak-DH), **por favor mira [Pruebas](/analysis/pruebas.md)**.
+
+*(Nota: Para ver la documentación en inglés, consulta **[README-English](README-English.md)**).*
 
 # Instalación
 
 Vaya a [/windows](windows) o [/linux](linux) e instale Arcadio en su teclado ANSI o ISO.
 
-Para sacarle todo el jugo a Arcadio, guíate por la tabla de colores inferior. Se recomienda usar una digitación alternativa, replicando el movimiento de *curl* (flexión) de la mano derecha también en la mano izquierda para lograr una escritura más natural.
-
-<img width="2252" height="612" alt="1000037095" src="https://github.com/user-attachments/assets/86fb61d7-0095-4777-b9c4-aaf387eef5b1" />
-
-
-
 # ¿Por qué se creó?
-
 
 Nació de una necesidad personal. Soy venezolano, escribir es mi hobby y como estudiante universitario estaba cansado de que mis dedos sufrieran por la ineficiencia de QWERTY. 
 
-Al no tener presupuesto para un teclado ortolineal o dividido, busqué alternativas de software (Dvorak, Colemak, Minimak). Ninguna me complació, ya que todas son para el idioma inglés, no existía algo pensado para el flujo de los hispanos. Así que me puse manos a la obra durante 4 meses.
+Al no tener presupuesto para un teclado ortolineal o dividido, busqué alternativas de software (Dvorak, Colemak, Minimak). Ninguna me complació por completo, ya que están diseñadas casi exclusivamente para el idioma inglés y penalizan el flujo natural del español. Así que me puse manos a la obra durante 2 meses.
 
 # ¿Cómo se diseñó?
 
-Investigué a fondo las alternativas existentes para extraer lo mejor de cada una. Analicé la frecuencia de aparición de las letras y bigramas del español para distribuir las teclas más comunes en los dedos más fuertes. Esto permitió balancear la carga de trabajo. 
+Investigué a fondo las alternativas existentes para extraer lo mejor de cada una. Analicé la frecuencia de aparición de letras, bigramas y trigramas del español para ubicar las teclas más comunes en los dedos más fuertes y en la fila base, balanceando la carga de trabajo entre ambas manos.
 
-Además, estudié la biomecánica de la mano para priorizar los movimientos más cómodos (como la flexión hacia adentro o *curl*, y los estiramientos rectos en lugar de laterales). Escribir en un teclado no es un movimiento natural, pero Arcadio busca que sea suave sin que se sienta confuso.
+Además, estudié la biomecánica de la mano para priorizar los movimientos más cómodos (como la flexión hacia adentro o *curl* y los desplazamientos verticales en lugar de estiramientos laterales). Escribir en un teclado convencional no es un movimiento anatómico natural, pero Arcadio busca hacerlo fluido sin destruir la memoria muscular previa.
 
-> **Nota técnica:** No se utilizó ningún algoritmo de generación automática (como `Carpalx` — ¡admito que no supe cómo instalarlo en mi PC!). En su lugar, el diseño fue un proceso empírico, utilizando el analizador de **Colemak-DH** y el **Keyboard Layout Analyzer (KLA)** como guías para validar matemáticamente la eficiencia de cada iteración.
+> **Nota técnica:** En lugar de depender de algoritmos de fuerza bruta (como `Carpalx`) que suelen optimizar métricas abstractas a costa de desordenar por completo el teclado, Arcadio siguió un proceso de diseño iterativo guiado por frecuencias lingüísticas y restricciones ergonómicas. Cada iteración fue validada matemáticamente mediante los analizadores de **Cyanophage**, **Colemak-DH** y **Keyboard Layout Analyzer (KLA)**.
 
 
 # Apoya el proyecto
 
-Arcadio es un proyecto de código abierto y gratuito. Si esta distribución de teclado te ha ayudado a escribir mejor, a reducir la fatiga o te ha salvado del síndrome del túnel carpiano, considera apoyar su desarrollo. ¡Cualquier aporte me ayuda a pagar el café (y los estudios) para seguir mejorándolo!
+Arcadio es un proyecto de código abierto y gratuito. Si esta distribución te ha resultado útil para mejorar tu comodidad al escribir o reducir la fatiga en tus manos, puedes apoyar su mantenimiento y desarrollo continuo a través de una donación voluntaria:
 
-[**Cómprame un café en Ko-fi**](https://ko-fi.com/angelos23)
+[**Apoyar en Ko-fi**](https://ko-fi.com/angelos23)
